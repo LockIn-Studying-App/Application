@@ -1,0 +1,22 @@
+{
+  "name": "LockIn",
+  "short_name": "LockIn",
+  "lang": "fr",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11141C",
+  "icons": [
+    {
+      "src": "./lockin-logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./lockin-logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
